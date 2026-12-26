@@ -1,0 +1,8 @@
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+__pycache__/
+*.pyc
